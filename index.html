@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Note Manager</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/NotesList.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="form-column">
+      <h2>Ajouter une note</h2>
+      <div id="note-form"></div>
+      <form action="" id="note-form-element">
+        <input type="text" name="title" placeholder="Titre"  />
+        <textarea name="description" placeholder="Description" ></textarea>
+        <button type="submit">Créer une note</button>
+        <div class="error-msg" style="color:red;display:none"></div>
+      </form>
+    </div>
+    <div class="list-column">
+      <h2>Liste des notes</h2>
+      <div id="notes-list"></div>
+    </div>
+  </div>
+</body>
+</html>
